@@ -1,0 +1,156 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+body {
+    background-color: #0d1117;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+    background-color: #161b22;
+    border-color: #30363d !important;
+}
+
+header h1 {
+    color: #ffffff;
+}
+
+header small {
+    color: #8b949e;
+}
+
+
+/* =========================
+   MENU LATERAL
+========================= */
+
+aside {
+    background-color: #161b22;
+    min-height: calc(100vh - 73px);
+    border-right: 1px solid #30363d;
+}
+
+aside h5 {
+    color: #8b949e;
+    margin-bottom: 20px;
+}
+
+.nav-link {
+    color: #8b949e;
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+.nav-link:hover {
+    background-color: #21262d;
+    color: #ffffff;
+}
+
+.nav-link.active {
+    background-color: #21262d;
+    color: #58a6ff;
+}
+
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+main h2 {
+    color: #ffffff;
+}
+
+main > p {
+    color: #8b949e;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #58a6ff;
+}
+
+.card h3 {
+    color: #58a6ff;
+}
+
+.card p {
+    color: #8b949e;
+}
+
+
+/* =========================
+   COMANDOS
+========================= */
+
+code {
+    display: block;
+    background-color: #0d1117;
+    color: #7ee787;
+    padding: 12px;
+    border-radius: 8px;
+    font-family: monospace;
+}
+
+/* =========================
+   CATEGORIA DO COMANDO
+========================= */
+
+.command-category {
+    background-color: #21262d;
+    color: #58a6ff;
+    font-weight: normal;
+}
+
+
+/* =========================
+   ÁREA DO COMANDO
+========================= */
+
+.command-code {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #0d1117;
+    padding: 10px;
+
+    border-radius: 8px;
+}
+
+.command-code code {
+    padding: 0;
+    margin: 0;
+}
+
+
+/* =========================
+   BOTÃO COPIAR
+========================= */
+
+.copy-button {
+    color: #8b949e;
+    border: none;
+}
+
+.copy-button:hover {
+    color: #ffffff;
+}

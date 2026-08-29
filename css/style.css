@@ -1,156 +1,55 @@
 /* =========================
-   CONFIGURAÇÕES GERAIS
-========================= */
-
-body {
-    background-color: #0d1117;
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-}
-
-
-/* =========================
    CABEÇALHO
 ========================= */
 
-header {
-    background-color: #161b22;
-    border-color: #30363d !important;
+.logo {
+    width: 50px;
+    height: 50px;
 }
 
-header h1 {
-    color: #ffffff;
+.search-box {
+    position: relative;
+    width: 340px;
 }
 
-header small {
-    color: #8b949e;
+.search-box input {
+    width: 100%;
+    height: 40px;
+    padding: 0 70px 0 40px;
+
+    background-color: #171d2e;
+    border: 1px solid #293149;
+    border-radius: 7px;
+
+    color: white;
+    outline: none;
 }
 
-
-/* =========================
-   MENU LATERAL
-========================= */
-
-aside {
-    background-color: #161b22;
-    min-height: calc(100vh - 73px);
-    border-right: 1px solid #30363d;
+.search-box input::placeholder {
+    color: #b0b5c3;
 }
 
-aside h5 {
-    color: #8b949e;
-    margin-bottom: 20px;
+.search-icon {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 18px;
+    height: 18px;
 }
 
-.nav-link {
-    color: #8b949e;
-    margin-bottom: 5px;
-    border-radius: 8px;
-}
+.shortcut {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
 
-.nav-link:hover {
-    background-color: #21262d;
-    color: #ffffff;
-}
+    padding: 3px 7px;
 
-.nav-link.active {
-    background-color: #21262d;
-    color: #58a6ff;
-}
+    background-color: #202638;
+    border-radius: 5px;
 
-
-/* =========================
-   CONTEÚDO
-========================= */
-
-main h2 {
-    color: #ffffff;
-}
-
-main > p {
-    color: #8b949e;
-}
-
-
-/* =========================
-   CARDS
-========================= */
-
-.card {
-    background-color: #161b22;
-    border: 1px solid #30363d;
-    border-radius: 12px;
-    transition: 0.2s;
-}
-
-.card:hover {
-    transform: translateY(-4px);
-    border-color: #58a6ff;
-}
-
-.card h3 {
-    color: #58a6ff;
-}
-
-.card p {
-    color: #8b949e;
-}
-
-
-/* =========================
-   COMANDOS
-========================= */
-
-code {
-    display: block;
-    background-color: #0d1117;
-    color: #7ee787;
-    padding: 12px;
-    border-radius: 8px;
-    font-family: monospace;
-}
-
-/* =========================
-   CATEGORIA DO COMANDO
-========================= */
-
-.command-category {
-    background-color: #21262d;
-    color: #58a6ff;
-    font-weight: normal;
-}
-
-
-/* =========================
-   ÁREA DO COMANDO
-========================= */
-
-.command-code {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    background-color: #0d1117;
-    padding: 10px;
-
-    border-radius: 8px;
-}
-
-.command-code code {
-    padding: 0;
-    margin: 0;
-}
-
-
-/* =========================
-   BOTÃO COPIAR
-========================= */
-
-.copy-button {
-    color: #8b949e;
-    border: none;
-}
-
-.copy-button:hover {
-    color: #ffffff;
+    color: #b0b5c3;
+    font-size: 12px;
 }

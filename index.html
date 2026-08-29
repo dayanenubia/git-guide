@@ -7,389 +7,47 @@
 
     <title>Git Guide</title>
 
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="imagex/png" href="./assets/icon.ico">
+
     <!-- Bootstrap -->
-    <link 
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
-        rel="stylesheet"
-    >
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
-
-    <body>
-
-    <!-- Cabeçalho -->
-    <header class="border-bottom">
+<body class="text-bg-dark p-3">
+    
+    <!--Cabeçalho-->
+    <herader class="border-bottom">
         <div class="container-fluid py-3">
-
             <div class="d-flex justify-content-between align-items-center">
-
+                
                 <!-- Logo e título -->
                 <div class="d-flex align-items-center gap-3">
-
                     <div>
-                        <strong> >_ </strong>
+                        <img src="assets/terminal.png" alt="Logo do Guia de Git" class="logo">
                     </div>
-
                     <div>
-                        <h1 class="h4 mb-0">Git Guide</h1>
+                        <h1 class="h4 mb-0">Guia de Git</h1>
                         <small>Comandos mais usados</small>
                     </div>
-
                 </div>
 
-                <!-- Busca -->
-                <div>
+                <!--Busca-->
+                <div class="search-box">
+                    <img src="assets/lupa.png" class="search-icon" alt="">
                     <input 
-                        type="text" 
+                        type="search" 
                         class="form-control" 
                         placeholder="Buscar comando..."
                     >
+                    <span class="shortcut">Ctrl K</span>
                 </div>
-
-                <!-- GitHub -->
-                <div>
-                    <a href="#" class="btn btn-outline-secondary">
-                        GitHub
-                    </a>
-                </div>
-
+                
             </div>
-
-        </div>
-    </header>
-
-
-    <!-- Conteúdo -->
-    <div class="container-fluid">
-
-        <div class="row">
-
-            <!-- Menu lateral -->
-            <aside class="col-md-3 col-lg-2 p-4">
-
-                <h5>Menu</h5>
-
-                <nav class="nav flex-column">
-
-                    <a class="nav-link active" href="#">
-                        🏠 Início
-                    </a>
-
-                    <a class="nav-link" href="#">
-                        ⚙️ Configuração
-                    </a>
-
-                    <a class="nav-link" href="#">
-                        📁 Repositório
-                    </a>
-
-                    <a class="nav-link" href="#">
-                        🔄 Alterações
-                    </a>
-
-                    <a class="nav-link" href="#">
-                        🌿 Branches
-                    </a>
-
-                    <a class="nav-link" href="#">
-                        ☁️ Remoto
-                    </a>
-
-                </nav>
-
-            </aside>
-
-
-            <!-- Conteúdo principal -->
-            <main class="col-md-9 col-lg-10 p-4">
-
-    <h2>Comandos mais usados</h2>
-
-    <p>
-        Os principais comandos do Git que você deve conhecer.
-    </p>
-
-
-    <!-- Cards dos comandos -->
-    <div class="row g-4">
-
-        <!-- Git Clone -->
-<div class="col-md-6 col-lg-4">
-
-    <div class="card command-card h-100">
-
-        <div class="card-body">
-
-            <span class="badge command-category">
-                📁 Repositório
-            </span>
-
-            <h3 class="h5 mt-3">
-                git clone
-            </h3>
-
-            <p>
-                Clona um repositório existente para o seu computador.
-            </p>
-
-            <div class="command-code">
-                <code>git clone &lt;url-do-repositorio&gt;</code>
-
-                <button class="btn btn-sm copy-button">
-                    📋
-                </button>
-            </div>
-
         </div>
 
-    </div>
-
-</div>
-
-
-       <!-- Git Init -->
-<div class="col-md-6 col-lg-4">
-
-    <div class="card command-card h-100">
-
-        <div class="card-body">
-
-            <span class="badge command-category">
-                ⚙️ Configuração
-            </span>
-
-            <h3 class="h5 mt-3">
-                git init
-            </h3>
-
-            <p>
-                Inicializa um novo repositório Git.
-            </p>
-
-            <div class="command-code">
-
-                <code>git init</code>
-
-                <button class="btn btn-sm copy-button">
-                    📋
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-        <!-- Git Add -->
-<div class="col-md-6 col-lg-4">
-
-    <div class="card command-card h-100">
-
-        <div class="card-body">
-
-            <span class="badge command-category">
-                🔄 Alterações
-            </span>
-
-            <h3 class="h5 mt-3">
-                git add
-            </h3>
-
-            <p>
-                Adiciona arquivos à área de staging.
-            </p>
-
-            <div class="command-code">
-
-                <code>git add &lt;arquivo&gt;</code>
-
-                <button class="btn btn-sm copy-button">
-                    📋
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-        <!-- Git Commit -->
-        <div class="col-md-6 col-lg-4">
-
-            <div class="card h-100">
-
-                <div class="card-body">
-
-                    <h3 class="h5">
-                        git commit
-                    </h3>
-
-                    <p class="text-secondary">
-                        Registra as alterações no repositório.
-                    </p>
-
-                    <code>
-                        git commit -m "mensagem"
-                    </code>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- Git Branch -->
-        <div class="col-md-6 col-lg-4">
-
-            <div class="card h-100">
-
-                <div class="card-body">
-
-                    <h3 class="h5">
-                        git branch
-                    </h3>
-
-                    <p class="text-secondary">
-                        Lista e gerencia branches.
-                    </p>
-
-                    <code>
-                        git branch
-                    </code>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- Git Merge -->
-        <div class="col-md-6 col-lg-4">
-
-            <div class="card h-100">
-
-                <div class="card-body">
-
-                    <h3 class="h5">
-                        git merge
-                    </h3>
-
-                    <p class="text-secondary">
-                        Mescla alterações de uma branch.
-                    </p>
-
-                    <code>
-                        git merge &lt;branch&gt;
-                    </code>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- Git Push -->
-        <div class="col-md-6 col-lg-4">
-
-            <div class="card h-100">
-
-                <div class="card-body">
-
-                    <h3 class="h5">
-                        git push
-                    </h3>
-
-                    <p class="text-secondary">
-                        Envia alterações para o repositório remoto.
-                    </p>
-
-                    <code>
-                        git push origin &lt;branch&gt;
-                    </code>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- Git Pull -->
-        <div class="col-md-6 col-lg-4">
-
-            <div class="card h-100">
-
-                <div class="card-body">
-
-                    <h3 class="h5">
-                        git pull
-                    </h3>
-
-                    <p class="text-secondary">
-                        Busca e mescla alterações do repositório remoto.
-                    </p>
-
-                    <code>
-                        git pull origin &lt;branch&gt;
-                    </code>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- Git Log -->
-        <div class="col-md-6 col-lg-4">
-
-            <div class="card h-100">
-
-                <div class="card-body">
-
-                    <h3 class="h5">
-                        git log
-                    </h3>
-
-                    <p class="text-secondary">
-                        Exibe o histórico de commits.
-                    </p>
-
-                    <code>
-                        git log
-                    </code>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</main>
-
-        </div>
-
-    </div>
-
-
-    <!-- JavaScript -->
-    <script src="js/script.js"></script>
-
+    </herader>
 </body>
-
-</html>
